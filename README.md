@@ -5,7 +5,7 @@ Project description: These projects use various CHIS datasets to explore and rep
 This work examines the reproducibility of various class projects and pee-reviewed manuscripts. 
 
 ## Acknowledgments
-This project was contributed to by Emily Richards, Kit McVey, and Kayla Weiss.
+This project was contributed to by Emily Richards, Kayla Weiss, and Kitt McVey.
 
 ## Created by
 * [@kittredgem](https://github.com/kittredgem)
