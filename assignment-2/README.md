@@ -8,6 +8,6 @@ With 2025 CHIS data having only been released in the past few weeks, this study 
 This project was contributed to by Emily Richards, Kitt McVey, and Kayla Weiss. It draws on inspiration from countless research studies that try to better understand what drives ER visit frequency.
 
 ## Created by
-* [https://github.com/kittredgem]
+*[https://github.com/kittredgem]*
 
 *kmcvey@ucla.edu*
