@@ -8,6 +8,6 @@ This work examines the reproducibility of various class projects and pee-reviewe
 This project was contributed to by Emily Richards, Kayla Weiss, and Kitt McVey.
 
 ## Created by
-* [@kittredgem](https://github.com/kittredgem)
+*[@kittredgem](https://github.com/kittredgem)*
 
 *kmcvey@ucla.edu*
